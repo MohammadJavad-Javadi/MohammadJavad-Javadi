@@ -28,6 +28,38 @@ I'm an Information Technology student interested in backend development and the 
 I enjoy learning software development through practical projects and continuously improving my programming skills.
 
 
+
+## Tech Stack
+
+### Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=cs" height="45" alt="C#" />
+</p>
+
+### .NET Ecosystem
+<p>
+  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET" />
+  <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET Core" />
+  <img src="https://img.shields.io/badge/EF_Core-512BD4?style=for-the-badge" alt="Entity Framework Core" />
+</p>
+
+### Databases
+<p>
+  <img src="https://skillicons.dev/icons?i=sqlite" height="45" alt="SQLite" />
+  <img src="https://skillicons.dev/icons?i=mssql" height="45" alt="SQL Server" />
+</p>
+
+### Development Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=visualstudio,vscode,rider,git,github,linux" height="45" alt="Development tools" />
+</p>
+
+### Currently Learning
+- SQL Server
+- RESTful API Design
+- Git and Version Control
+
+
 ## Tech Stack
 
 ### Languages & Frameworks
