@@ -1,0 +1,43 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#25245f"/>
+      <stop offset="55%" stop-color="#5146a9"/>
+      <stop offset="100%" stop-color="#176caa"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#a5a1ff" stop-opacity=".5"/>
+      <stop offset="100%" stop-color="#5ed9ef" stop-opacity=".08"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="320" rx="22" fill="url(#bg)"/>
+  <circle cx="1040" cy="70" r="220" fill="url(#glow)"/>
+  <circle cx="1100" cy="290" r="150" fill="#8c8aff" opacity=".12"/>
+
+  <g fill="none" stroke="#ffffff" stroke-opacity=".16">
+    <path d="M760 0 L950 190 L1200 70"/>
+    <path d="M850 320 L1050 120 L1200 240"/>
+    <circle cx="1000" cy="160" r="110"/>
+    <circle cx="1000" cy="160" r="150"/>
+  </g>
+
+  <g fill="#ffffff" font-family="Arial, sans-serif">
+    <text x="65" y="112" font-size="44" font-weight="700">
+      MOHAMMAD JAVAD JAVADI
+    </text>
+    <text x="68" y="165" font-size="27" fill="#d8d7ff">
+      Junior .NET Backend Developer
+    </text>
+    <text x="68" y="220" font-size="19" fill="#ffffff" opacity=".85">
+      C#  ·  .NET  ·  ASP.NET Core  ·  Entity Framework Core
+    </text>
+  </g>
+
+  <g fill="none" stroke="#ffffff" stroke-width="3" opacity=".8">
+    <path d="M1010 115 L1050 155 L1010 195"/>
+    <path d="M1090 115 L1050 155 L1090 195"/>
+    <path d="M1058 205 L1075 105"/>
+  </g>
+</svg>
