@@ -27,25 +27,43 @@ I'm an Information Technology student interested in backend development and the 
 
 I enjoy learning software development through practical projects and continuously improving my programming skills.
 
+
 ## Tech Stack
 
-**Currently Working With**
+### Languages & Frameworks
 
-<p>
-  <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white" />
-  <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
-  <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
-  <img src="https://img.shields.io/badge/Entity_Framework_Core-512BD4?style=flat-square" />
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,visualstudio,vscode" height="45" alt="C#, .NET, Visual Studio, VS Code" />
 </p>
 
-**Currently Learning**
+### Database & Tools
 
-<p>
-  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" />
-  <img src="https://img.shields.io/badge/REST_APIs-005571?style=flat-square" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=sqlite,git,github,linux" height="45" alt="SQLite, Git, GitHub, Linux" />
 </p>
+
+### Currently Learning
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mssql" height="45" alt="Microsoft SQL Server" />
+</p>
+
+
+## GitHub Statistics
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=MohammadJavad-Javadi&show_icons=true&theme=transparent&hide_border=true"
+    height="165"
+    alt="GitHub statistics"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohammadJavad-Javadi&layout=compact&theme=transparent&hide_border=true"
+    height="165"
+    alt="Most used languages"
+  />
+</p>
+
 
 ## Featured Projects
 
