@@ -49,21 +49,20 @@ I enjoy learning software development through practical projects and continuousl
 </p>
 
 
-## GitHub Statistics
+## GitHub Statistics</h2>
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=MohammadJavad-Javadi&show_icons=true&theme=transparent&hide_border=true"
+    src="https://github-stats-extended.vercel.app/api?username=MohammadJavad-Javadi&show_icons=true&theme=transparent&hide_border=true"
     height="165"
     alt="GitHub statistics"
   />
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohammadJavad-Javadi&layout=compact&theme=transparent&hide_border=true"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=MohammadJavad-Javadi&layout=compact&theme=transparent&hide_border=true"
     height="165"
     alt="Most used languages"
   />
 </p>
-
 
 ## Featured Projects
 
