@@ -1,54 +1,104 @@
-
 <p align="center">
-  <img src="./assets/profile-banner.svg" width="100%" alt="Mohammad Javad Javadi - Junior .NET Backend Developer" />
+  <img
+    src="./assets/profile-banner.svg"
+    width="100%"
+    alt="Mohammad Javad Javadi - Junior .NET Backend Developer"
+  />
 </p>
 
-<h3 align="center">
-  Junior .NET Backend Developer
-</h3>
+<h1 align="center">Mohammad Javad Javadi</h1>
+
+<h3 align="center">Junior .NET Backend Developer</h3>
 
 <p align="center">
-  Focused on building backend applications with C# and .NET.
+  Building backend applications with C#, .NET, and ASP.NET Core.
 </p>
 
 <p align="center">
   <a href="https://github.com/MohammadJavad-Javadi">
-    <img src="https://img.shields.io/badge/GitHub-MohammadJavad--Javadi-181717?style=flat-square&logo=github" alt="GitHub" />
+    <img
+      src="https://img.shields.io/badge/GitHub-MohammadJavad--Javadi-181717?style=for-the-badge&logo=github"
+      alt="GitHub"
+    />
   </a>
-  <img src="https://img.shields.io/badge/C%23-Language-512BD4?style=flat-square&logo=csharp&logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/.NET-Platform-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET" />
+  <img
+    src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white"
+    alt="C#"
+  />
+  <img
+    src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"
+    alt=".NET"
+  />
 </p>
 
 ---
 
 ## About Me
 
-I'm an Information Technology student interested in backend development and the .NET ecosystem.
+I am an Information Technology student focused on backend development with C# and .NET.
 
-I enjoy learning software development through practical projects and continuously improving my programming skills.
+I learn software development by building practical projects and improving my understanding of API design, databases, clean code, and version control.
+
+My current focus is developing RESTful APIs with ASP.NET Core Minimal APIs and Entity Framework Core.
 
 ## Tech Stack
 
-### Languages & Frameworks
+### Languages and Frameworks
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,visualstudio,vscode" height="45" alt="C#, .NET, Visual Studio, VS Code" />
+<p>
+  <img
+    src="https://skillicons.dev/icons?i=cs,dotnet,visualstudio,vscode"
+    height="48"
+    alt="C#, .NET, Visual Studio, and Visual Studio Code"
+  />
 </p>
 
-### Database & Tools
+### Databases and Tools
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=sqlite,git,github,linux" height="45" alt="SQLite, Git, GitHub, Linux" />
+<p>
+  <img
+    src="https://skillicons.dev/icons?i=sqlite,git,github"
+    height="48"
+    alt="SQLite, Git, and GitHub"
+  />
 </p>
 
-### Currently Learning
+## Featured Project
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=mssql" height="45" alt="Microsoft SQL Server" />
-</p>
+### [NorthwindShop.Api](https://github.com/MohammadJavad-Javadi/NorthwindShop.Api)
 
+An educational and ongoing backend project built with ASP.NET Core Minimal APIs, Entity Framework Core, and SQLite.
 
-## GitHub Statistics</h2>
+The project is based on the Northwind sample database and focuses on learning the fundamentals of backend API development.
+
+### Implemented Features
+
+- Product CRUD operations
+- DTO-based request and response models
+- Input validation using `IEndpointFilter`
+- Entity Framework Core database access
+- SQLite database integration
+- Asynchronous database operations
+- `AsNoTracking` for read-only queries
+- HTTP status codes such as `200`, `201`, and `404`
+- Product list pagination using `skip` and `take`
+- Entity relationships between products, categories, orders, and order details
+
+## Currently Learning
+
+- Designing and building RESTful APIs with ASP.NET Core
+- Working with Entity Framework Core
+- Dependency Injection in .NET applications
+- DTO design and request validation
+- SQL and relational database concepts
+- Git and GitHub workflows
+- Improving backend project structure
+
+## Education
+
+Bachelor's Student in Information Technology
+
+## GitHub Statistics
 
 <p align="center">
   <img
@@ -59,32 +109,12 @@ I enjoy learning software development through practical projects and continuousl
   <img
     src="https://github-stats-extended.vercel.app/api/top-langs/?username=MohammadJavad-Javadi&layout=compact&theme=transparent&hide_border=true"
     height="165"
-    alt="Most used languages"
+    alt="Most used programming languages"
   />
 </p>
-
-## Featured Projects
-
-### Northwind Minimal API
-
-An ongoing backend project built with ASP.NET Core Minimal APIs and Entity Framework Core.
-
-**Technologies:** C#, ASP.NET Core, EF Core, SQLite.
-
-## Currently Focusing On
-
-- Building RESTful APIs with ASP.NET Core.
-- Working with Entity Framework Core.
-- Understanding Dependency Injection.
-- Improving SQL and relational database skills.
-- Learning Git and version control workflows.
-
-## Education
-
-Bachelor's Student in Information Technology (IT).
 
 ---
 
 <p align="center">
-  <i>Always learning, building, and improving.</i>
+  Always learning, building, and improving.
 </p>
