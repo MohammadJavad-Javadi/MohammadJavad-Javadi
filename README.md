@@ -1,3 +1,7 @@
+<p align="right">
+  <a href="./README.fa.md">نسخهٔ فارسی</a>
+</p>
+
 <p align="center">
   <img
     src="./assets/profile-banner.svg"
